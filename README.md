@@ -88,5 +88,5 @@ jupyter notebook a3c_kung_fu.ipynb
 
 ## Notes
 
-- [Add here if applicable: "Structure based on [course / tutorial name]; the hyperparameters and results are from my own training run."]
+- This is not 100% my own code I learned this from "AI A-Z [2026]: Agentic AI, Gen AI, Prompt Engineering and RL" By Hadelin De Ponteves and Krill Eremenko located on Udemy.
 - The `step()` results are unpacked as `state, reward, done, info, _`, but Gymnasium returns `(observation, reward, terminated, truncated, info)`, so the variable called `info` actually holds `truncated`. This doesn't affect training because only `terminated` is used.
