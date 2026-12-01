@@ -22,7 +22,7 @@ v2 fixes a bug in my first version (v1): its critic returned the value of only t
 
 The first row is the notebook's own final test of the best saved model ([`final_results.json`](v2_fixed/final_results.json)). The other two rows come from [`evaluate.py`](v2_fixed/evaluate.py), using the same saved model and the same 20 game seeds. Because moves are sampled, every rerun of the first test draws different moves: a rerun on a CPU averaged 24,145 ± 7,006.
 
-- **Training:** 10 million agent steps (40 million game frames, 3,573 games), with 16 copies of the game running in parallel. Colab disconnected during the run, and training resumed from the last checkpoint. The final session ran at about 630 steps per second on a Colab A100 GPU, which works out to about 4.4 hours for the whole run.
+- **Training:** 10 million agent steps (40 million game frames, 3,573 games), with 16 copies of the game running in parallel. Colab disconnected during the run, and training resumed from the last checkpoint. The final session ran at about 630 steps per second on a Colab T4 GPU, which works out to about 4.4 hours for the whole run.
 - **Best model:** saved at step 7 million, where it had the highest test average during training (29,560 over 5 games). The final test uses 20 different games, and it came out lower. That is expected: picking the best of 10 small tests favors one that got lucky.
 - **Training average:** the 100-game average rose from 1,681 over the first 100 games to a peak of 27,082 at 5.6 million steps, and ended at 22,440.
 - **Recorded game:** the video stops after 200 seconds of play. The game was still going, at 25,600 points.
@@ -210,4 +210,4 @@ The notebook's output shows only the last training session (from step 9 million)
 ## Credits
 
 - v1 follows the course "AI A-Z [2026]: Agentic AI, Gen AI, Prompt Engineering and RL" by Hadelin de Ponteves and Kirill Eremenko on Udemy.
-- I used Claude (Anthropic's AI assistant) to help find the bug and write v2. I trained v2 in Colab, and every result on this page comes from that run and its saved model.
+- Claude (Anthropic's AI assistant) to help find the bug. I Ahmad Ammar rewrote, trained v2 in Colab, and every result on this page comes from that run and its saved model.
